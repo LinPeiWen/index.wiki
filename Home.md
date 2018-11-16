@@ -10,9 +10,9 @@ Welcome to the index wiki!
 	var info;
 	info= new Array(4);
 	info[0]="1学号：1540665119";
-	info[1]="2姓名：林沛雯";
-	info[2]="3专业：数字媒体技术";
-	info[3]="4班级：15数字媒体技术1班";
+	info[1]="2姓名：";
+	info[2]="3专业：";
+	info[3]="4班级：";
 	document.write("学生信息：<br>"+info+"<br>");
 	/*用push在数组尾部添加元素*/
 	document.write("新增信息(使用push())：<br>");
